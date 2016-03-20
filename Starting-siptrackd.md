@@ -10,13 +10,13 @@ Minimum number of arguments.
 
 See the example in the repo. 
 
-  [mysql]
-  hostname=localhost
-  username=root
-  password=secret password
-  dbname=siptrackd
-  
-  [sqlite]
-  filename=/tmp/siptrackd.db
+    [mysql]
+    hostname=localhost
+    username=root
+    password=secret password
+    dbname=siptrackd
+    
+    [sqlite]
+    filename=/tmp/siptrackd.db
 
 You must create the DB, tables will be created at first start.
